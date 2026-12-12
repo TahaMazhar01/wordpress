@@ -31,3 +31,6 @@ forgeline/dist/forgeline-steel-child.zip
 .DS_Store
 Thumbs.db
 *.log
+
+# Nestora is a separate project at D:/per/wordpress/nestora; this is its retired local backup.
+/nestora/
